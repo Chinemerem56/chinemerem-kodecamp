@@ -1,0 +1,248 @@
+<!DOCTYPE HTML>
+<html>
+      <head>
+            <title>Assignment on Kodecamp</title>
+            <body>
+                  <style>
+                         
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #fef8f0;
+            color: #2d1b0c;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            padding: 2rem 2rem 3rem;
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #c2410c, #f97316);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .subhead {
+            font-size: 1.2rem;
+            color: #5a3e2b;
+            border-left: 5px solid #f97316;
+            padding-left: 1rem;
+            margin: 1rem 0 2rem 0;
+        }
+
+        .card {
+            background: #fffaf5;
+            border-radius: 1.5rem;
+            padding: 1.6rem;
+            margin-bottom: 2rem;
+            border: 1px solid #ffe1c6;
+            transition: all 0.2s;
+        }
+
+        .card h2 {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: #c2410c;
+            border-bottom: 2px dashed #ffd8ae;
+            padding-bottom: 0.5rem;
+        }
+
+        .icon {
+            font-size: 1.8rem;
+        }
+
+        .problem-box {
+            background: #fff0e6;
+            border-left: 6px solid #dc2626;
+        }
+
+        .users-box {
+            background: #eef7ff;
+            border-left: 6px solid #2563eb;
+        }
+
+        .why-box {
+            background: #eefcef;
+            border-left: 6px solid #16a34a;
+        }
+
+        .solution-box {
+            background: #fff1e0;
+            border-left: 6px solid #f97316;
+        }
+
+        .feature-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .feature {
+            background: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 2rem;
+            font-weight: 500;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            border: 1px solid #ffd1a5;
+        }
+
+        .tech-badge {
+            background: #2d1b0c;
+            color: white;
+            padding: 0.25rem 0.9rem;
+            border-radius: 2rem;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-right: 0.6rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .mockup {
+            background: #2e241f;
+            color: white;
+            border-radius: 1rem;
+            padding: 1rem;
+            text-align: center;
+            margin: 1.5rem 0 0.5rem;
+            font-family: monospace;
+        }
+
+        hr {
+            margin: 1.5rem 0;
+            border-color: #ffdec2;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: #a05e2c;
+        }
+
+        @media (max-width: 650px) {
+            .container {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+                  </style>
+                  <div class="container">
+    <h1>🍲 FreshBite Store — Digital Presence</h1>
+    <div class="subhead">
+        One‑page project documentation | Front‑end landing page for a local food business
+    </div>
+
+    <!-- 1. Problem -->
+    <div class="card problem-box">
+        <h2><span class="icon">⚠️</span> 1. Describe the problem</h2>
+        <p><strong>The local food seller (small restaurant / home kitchen / takeaway) has <em>no online storefront</em>.</strong> Customers cannot:</p>
+        <ul style="margin-left: 1.5rem; margin-top: 0.7rem;">
+            <li>View today’s fresh menu or prices before visiting</li>
+            <li>Know operating hours or special dishes</li>
+            <li>Contact the seller easily for bulk orders</li>
+            <li>Trust food quality without visual proof (photos)</li>
+        </ul>
+        <p style="margin-top: 0.7rem;">➡️ Result: lost sales, walk‑in only model, and missed digital visibility.</p>
+    </div>
+
+    <!-- 2. Target users -->
+    <div class="card users-box">
+        <h2><span class="icon">👥</span> 2. Define the target users</h2>
+        <ul style="margin-left: 1.5rem;">
+            <li><strong>Local residents</strong> (families, students, workers) who want quick meals nearby</li>
+            <li><strong>Office employees</strong> looking for lunch specials / group orders</li>
+            <li><strong>Elderly or non‑tech savvy users</strong> – simple, large buttons, clear contact info</li>
+            <li><strong>Returning customers</strong> who want to check daily menu changes</li>
+        </ul>
+        <p style="margin-top: 0.7rem;">🎯 <em>Primary user goal:</em> find menu + price + location in under 20 seconds on mobile.</p>
+    </div>
+
+    <!-- 3. Why it matters -->
+    <div class="card why-box">
+        <h2><span class="icon">🔥</span> 3. Why it matters</h2>
+        <p><strong>80% of customers check a restaurant online before ordering</strong>. Without a web presence:</p>
+        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+            <li>Business loses to competitors with even a simple landing page</li>
+            <li>Inefficient phone calls for basic info (menu, hours)</li>
+            <li>No trust / legitimacy for new customers</li>
+            <li>Missed opportunity for higher average order (upsell combos)</li>
+        </ul>
+        <p>✅ A clean front‑end landing page = <strong>more foot traffic, more calls, more daily orders</strong>.</p>
+    </div>
+
+    <!-- 4. Proposed solution direction -->
+    <div class="card solution-box">
+        <h2><span class="icon">🚀</span> 4. Proposed solution direction</h2>
+        <p><strong>Build a responsive, fast, and accessible food store landing page</strong> using modern front‑end technologies. No backend required initially — just static HTML/CSS/JS with mock data (easy to later connect to CMS).</p>
+        
+        <div style="margin: 1.2rem 0 0.8rem 0;"><strong>✨ Key front‑end features:</strong></div>
+        <div class="feature-grid">
+            <span class="feature">🍔 Dynamic menu grid (cards)</span>
+            <span class="feature">📞 Click-to-call button</span>
+            <span class="feature">📍 Google Maps embed</span>
+            <span class="feature">⏰ Live opening status</span>
+            <span class="feature">🖼️ Food photo gallery</span>
+            <span class="feature">📝 Daily special highlight</span>
+            <span class="feature">📱 Mobile-first layout</span>
+            <span class="feature">⭐ Customer review preview</span>
+        </div>
+
+        <div style="margin: 1rem 0 0.5rem 0;"><strong>🛠️ Tech stack (front‑end only):</strong></div>
+        <div>
+            <span class="tech-badge">HTML </span>
+            <span class="tech-badge">CSS + Flex/Grid</span>
+            <span class="tech-badge">JavaScript (ES6)</span>
+            <span class="tech-badge">LocalStorage (cart demo)</span>
+            <span class="tech-badge">FontAwesome/Icons</span>
+        </div>
+        
+        <!-- simple mockup visual -->
+        <div class="mockup">
+            🧾 [ FreshBite Store ] <br>
+            🥗 Daily special: Jollof Rice + Chicken – 4000Naira <br>
+            📍 123 Main Street | 🕒 11am – 9pm <br>
+            📞 Call: +234 81250 45024
+        </div>
+        
+        <p style="margin-top: 1rem;"><strong>🎯 Outcome:</strong> Easy to update, ultra fast, works on any device. The food seller gets a professional digital storefront within days.</p>
+    </div>
+
+    <hr>
+    <div style="text-align: center; margin-top: 1rem;">
+        <p style="font-size: 1.1rem;">✅ <strong>Next steps</strong> – design hi‑fi wireframes → build component‑based landing page → deploy on Vercel/Git-hub for free.</p>
+        <p style="margin-top: 1rem;">📎 This documentation serves as a blueprint for the front‑end solution.</p>
+    </div>
+    <footer>
+        🧑‍🍳 Built by a front‑end developer | One‑page project presentation
+                             Chinemerem Felix
+               this the link of my post so far <button><a href="http://youtube.com/post/UgkxGLRzUiW2UYUQ2OsZ2L-r8u5cgmvbQB8R?si=5L5_MzeUyMs5HLBl">View My Post</a></button>
+                   <div>
+            <img src="my assignment image.png"  alt="assignment image" style="width: 200px; margin-top: 1rem;">
+         </div>
+    </footer>
+</div>
+            </body>
+      </head>
+</html>
